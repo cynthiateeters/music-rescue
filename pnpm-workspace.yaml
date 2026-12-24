@@ -8,3 +8,8 @@ ignoredOptionalDependencies:
 # so pnpm stops asking and `pnpm dev` can start.
 allowBuilds:
   protobufjs: false
+
+# rolldown's WebAssembly build is only for machines with no native build, and it
+# brings five more packages, two of them betas. "-" leaves it out.
+overrides:
+  "@rolldown/binding-wasm32-wasi": "-"
